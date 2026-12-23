@@ -41,7 +41,7 @@ A API sobe com Swagger UI na raiz (ambiente de desenvolvimento) para explorar os
 
 | Variável | Descrição |
 |---|---|
-| `ConnectionStrings__DefaultConnection` | Connection string do PostgreSQL (ou `DATABASE_URL`) |
+| `ConnectionStrings__DefaultConnection` | Connection string do PostgreSQL |
 | `Jwt__Key` | Chave de assinatura dos tokens JWT (mín. 32 caracteres) |
 | `Jwt__Issuer` / `Jwt__Audience` | Emissor e audiência dos tokens (opcional; há padrão no `appsettings.json`) |
 

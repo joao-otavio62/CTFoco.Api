@@ -41,9 +41,9 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 // Banco de dados (Configurado para PostgreSQL / Neon DB)
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? builder.Configuration["DATABASE_URL"]
-    ?? "Host=localhost;Database=ctfoco;Username=postgres;Password=postgres";
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+if (string.IsNullOrWhiteSpace(connectionString))
+    throw new InvalidOperationException("Defina ConnectionStrings__DefaultConnection.");
 
 builder.Services.AddDbContext<AppDbContext>(options => options.UseNpgsql(connectionString));
 
